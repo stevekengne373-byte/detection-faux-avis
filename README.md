@@ -1,11 +1,11 @@
-# 🔍 Détecteur de Faux Avis Amazon — Machine Learning & NLP
+#  Détecteur de Faux Avis Amazon — Machine Learning & NLP
 
 > Projet Data Science — Classification de texte avec Python  
 > **Objectif : Détecter automatiquement les faux avis générés par ordinateur sur Amazon**
 
 ---
 
-## 📌 Pourquoi ce projet ?
+##  Pourquoi ce projet ?
 
 Les faux avis sur les plateformes e-commerce représentent un problème majeur : ils trompent les consommateurs et faussent la concurrence. Ce projet simule ce qu'une équipe data ferait concrètement pour attaquer ce problème : analyser des données réelles, entraîner un modèle de Machine Learning, et évaluer ses performances.
 
@@ -13,7 +13,7 @@ C'est un projet de bout en bout : de la donnée brute jusqu'à un modèle capabl
 
 ---
 
-## 🎯 Objectif
+## Objectif
 
 Construire un **modèle de classification binaire** capable de distinguer :
 - Les avis **OR** (Original) → vrais avis écrits par des humains
@@ -21,7 +21,7 @@ Construire un **modèle de classification binaire** capable de distinguer :
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 - **Source** : [Kaggle — Fake Reviews Dataset](https://www.kaggle.com/datasets/mexwell/fake-reviews-dataset)
 - **Taille** : 40 432 avis
@@ -67,7 +67,7 @@ Construire un **modèle de classification binaire** capable de distinguer :
 
 ---
 
-## 🔄 Étapes du projet
+##  Étapes du projet
 
 ### ✅ Étape 1 — Chargement du dataset
 Importation du fichier CSV avec Pandas. Vérification des dimensions, des colonnes et des premières lignes.
@@ -103,20 +103,20 @@ APRÈS : "love well made sturdy comfortable"
 
 ---
 
-### ⏳ Étape 4 — Vectorisation TF-IDF
+### Étape 4 — Vectorisation TF-IDF
 Transformation du texte propre en vecteurs numériques que le modèle peut comprendre.  
 Le TF-IDF attribue un score à chaque mot selon sa fréquence dans un avis et sa rareté dans l'ensemble du dataset.
 
 ---
 
-### ⏳ Étape 5 — Entraînement du modèle
+### Étape 5 — Entraînement du modèle
 Test de deux modèles de classification :
 - **Régression Logistique** — modèle simple, rapide et interprétable
 - **Random Forest** — modèle plus complexe basé sur des arbres de décision
 
 ---
 
-### ⏳ Étape 6 — Évaluation des résultats
+###  Étape 6 — Évaluation des résultats
 Analyse des performances via :
 - **Matrice de confusion** — visualise les vrais positifs, faux positifs, etc.
 - **Précision et Recall** — mesures de performance sur chaque classe
@@ -124,7 +124,7 @@ Analyse des performances via :
 
 ---
 
-## 📊 Résultats attendus
+##  Résultats attendus
 
 | Modèle | Précision estimée |
 |---|---|
@@ -133,7 +133,7 @@ Analyse des performances via :
 
 ---
 
-## 🚀 Ce que j'aurais fait avec plus de temps
+##  Ce que j'aurais fait avec plus de temps
 
 - **Fine-tuning BERT** via Hugging Face pour capturer le contexte sémantique des phrases
 - **Déploiement FastAPI** : une API REST qui prend un avis en entrée et retourne une probabilité de faux
@@ -153,7 +153,6 @@ projet_faux_avis/
 
 ---
 
-## 👤 Auteur
+## 👤 Auteur : Steve kengne
 
-Projet réalisé dans le cadre d'une candidature en alternance **IA & Data**.  
 Stack : Python · Pandas · NLTK · Scikit-learn · Matplotlib · Seaborn
